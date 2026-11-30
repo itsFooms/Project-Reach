@@ -180,6 +180,42 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 5518679440454518656}
     m_Modifications:
+    - target: {fileID: 5715861017760765322, guid: 572c26a0233c5634d87e192be0336ad0, type: 3}
+      propertyPath: m_TileSpriteArray.Array.data[0].m_Data
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 5715861017760765322, guid: 572c26a0233c5634d87e192be0336ad0, type: 3}
+      propertyPath: m_TileSpriteArray.Array.data[1].m_Data
+      value: 
+      objectReference: {fileID: 1901992341, guid: 66453c654294d2045aa5eb98e5ea9f7d, type: 3}
+    - target: {fileID: 5715861017760765322, guid: 572c26a0233c5634d87e192be0336ad0, type: 3}
+      propertyPath: m_TileSpriteArray.Array.data[2].m_Data
+      value: 
+      objectReference: {fileID: 1061988685, guid: 66453c654294d2045aa5eb98e5ea9f7d, type: 3}
+    - target: {fileID: 5715861017760765322, guid: 572c26a0233c5634d87e192be0336ad0, type: 3}
+      propertyPath: m_TileSpriteArray.Array.data[4].m_Data
+      value: 
+      objectReference: {fileID: -430683636, guid: 2cb0922d13bcfab43a62fe77f23ab602, type: 3}
+    - target: {fileID: 5715861017760765322, guid: 572c26a0233c5634d87e192be0336ad0, type: 3}
+      propertyPath: m_TileSpriteArray.Array.data[0].m_RefCount
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5715861017760765322, guid: 572c26a0233c5634d87e192be0336ad0, type: 3}
+      propertyPath: m_TileSpriteArray.Array.data[4].m_RefCount
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5715861017760765322, guid: 572c26a0233c5634d87e192be0336ad0, type: 3}
+      propertyPath: m_Tiles.Array.data[263].second.m_TileSpriteIndex
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 5715861017760765322, guid: 572c26a0233c5634d87e192be0336ad0, type: 3}
+      propertyPath: m_Tiles.Array.data[303].second.m_TileSpriteIndex
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5715861017760765322, guid: 572c26a0233c5634d87e192be0336ad0, type: 3}
+      propertyPath: m_Tiles.Array.data[304].second.m_TileSpriteIndex
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7299606483279535229, guid: 572c26a0233c5634d87e192be0336ad0, type: 3}
       propertyPath: m_Name
       value: Platformer Palette
@@ -234,7 +270,7 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 8581982686217164319, guid: 572c26a0233c5634d87e192be0336ad0, type: 3}
   m_PrefabInstance: {fileID: 3711302614743838366}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &7205228541830507310
+--- !u!114 &7689467307091953239
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}

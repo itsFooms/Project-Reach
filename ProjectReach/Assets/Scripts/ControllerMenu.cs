@@ -6,7 +6,7 @@ public class ControllerMenu : MonoBehaviour
 {
     public void ChargerJeu()
     {
-        SceneManager.LoadScene("Game");
+        SceneManager.LoadScene("Niveau1");
     }
 
     public void NiveauScreen()
